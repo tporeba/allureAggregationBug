@@ -1,0 +1,15 @@
+plugins {
+    id "java"
+    id "io.qameta.allure" version "4.1.0"
+}
+
+repositories { mavenCentral() }
+
+allure { version = "3.11.0" }
+
+dependencies {
+    testImplementation "org.junit.jupiter:junit-jupiter:5.13.4"
+    testRuntimeOnly "io.qameta.allure:allure-jupiter:2.35.2"
+}
+
+test { useJUnitPlatform() }
